@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project output folders (never commit client project data)
+0.ai-context/
+*.pdf
+*.png
+*.txt
+
+# Exceptions — keep template and reference markdown
+!templates/*.md
+!references/*.md
+!docs/*.pdf
+
+# IDE
+.vscode/
+.idea/
