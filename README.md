@@ -186,6 +186,6 @@ Once this runs, you can build lightweight skills for repeating workflows. Each s
 
 ## About
 
-Built by [Hamza Jabbar](https://hamzajabbar.online) for construction firms using Claude Co-work.
+Built by [Hamza Jabbar](https://thehamzajabbar.com) for construction firms using Claude Co-work.
 
 Questions about setting this up for your business — reach out directly.
